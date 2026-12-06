@@ -26,12 +26,7 @@ I'm **Adas**
 
 ## 📊 GitHub Stats
 <p>
-	<img src="./adas-ascii.svg" width="330" align="top"/>
 	<img src="https://raw.githubusercontent.com/adasjusk/adasjusk/main/github-metrics.svg" width="450" align="top"/>
 </p>
-
-<h3><code>adasjusk@github ~ $ ./contributions.sh</code></h3>
-
-<img src="./contrib-heatmap.svg" width="860" alt="contribution graph" />
 
 ### Check out my website: https://oranges.lt/
