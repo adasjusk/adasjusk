@@ -5,7 +5,6 @@ I'm **Adas**
 🐧 I use Arch BTW <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/archlinux/archlinux-original.svg" height="19" alt="arch logo"  /> <br>
 🌱 I’m currently learning **C++ and rust**. I make programs and study a lot. <br>
 ✨ Trying To Make Windows sometimes Linux Apps Mini Ecosystem and plugins for games<br>
-🗨️ My discord: adasjusk and email: adasjusk@oranges.lt<br>
 🍊 My studio site [oranges.lt/](https://oranges.lt)
 
 ## 🧑‍💻 Languages And Tools:
